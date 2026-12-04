@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://siddartha-jamandla.github.io/Blow-Crackers/sitemap.xml
